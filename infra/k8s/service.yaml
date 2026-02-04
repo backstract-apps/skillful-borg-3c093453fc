@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: skillful-borg-3c093453fc-srv
+  namespace: apps-dev
+spec:
+  selector:
+    app: skillful-borg-3c093453fc
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
